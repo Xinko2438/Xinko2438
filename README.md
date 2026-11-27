@@ -19,6 +19,8 @@
 - **作品**：香氛交互展示（Aura Lab） · AI 写真工作台（Portrait Lab） · 数学错因诊断小程序（Math Insight） · 本地优先思维导图（栖思） · Web 动效参考库（Motion Vault）
 - **关注**：多模型路由与编排 · MCP 工具调用 · 结构化检索（RAG） · 前端交互与工程落地
 
+- [Bollo 小店 · AI Shop](https://aishop.sparkye.web.id/)
+
 ## 技术栈
 
 **语言与框架**  
@@ -60,8 +62,13 @@
 
 ## 作品集在线预览
 
+[查看完整选集](https://xinko.link/folio/)
+
 | 作品 | 简介 | 在线预览 |
 | :-- | :-- | :-- |
+| **UI Library** | 可交互的 UI 组件库 | [打开作品](https://xinko.link/folio/ui-library/new) |
+| **Motion Vault** | 网页动效与交互参考库 | [打开作品](https://xinko.link/folio/motion-vault/) |
+| **Portrait Lab** | AI 写真工作台 · 成片评审与对比 | [打开作品](https://xinko.link/folio/portrait-lab/?run=run-demo-review&from=history) |
 | **Aura Lab · 气味构筑所** | 香氛品牌交互展示 · 产品陈列与气味调配可视化 | [打开作品](https://aura-lab-showcase.vercel.app/) |
 
 ## 精选项目
