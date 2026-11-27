@@ -18,7 +18,6 @@
 - **方向**：AI Native 产品设计 · 多 Agent 协作系统 · 全栈开发
 - **作品**：香氛交互展示（Aura Lab） · AI 写真工作台（Portrait Lab） · 数学错因诊断小程序（Math Insight） · 本地优先思维导图（栖思） · Web 动效参考库（Motion Vault）
 - **关注**：多模型路由与编排 · MCP 工具调用 · 结构化检索（RAG） · 前端交互与工程落地
-
 - [Bollo 小店 · AI Shop](https://aishop.sparkye.web.id/)
 
 ## 技术栈
