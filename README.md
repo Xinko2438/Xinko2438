@@ -78,4 +78,7 @@
 | **[栖思 Qisi](https://github.com/Xinko2438/qisi-mindmap)** | 本地优先的思维导图工作台 · 图文节点、多维关系线与单文件便携导出 |
 | **[Motion Vault](https://github.com/Xinko2438/Motion-Vault)** | Web 动效与交互参考库 · 双模预览沙箱、源码映射与 Agent 按需检索 CLI |
 
-**开源贡献** · [OpenMausBot #4544](https://github.com/milind-soni/OpenMausBot/pull/4544)：修复自定义数据目录下的桌面文件保存与路径校验，补充回归测试（Draft PR）。
+**开源贡献**
+
+- [OpenMausBot #4544](https://github.com/milind-soni/OpenMausBot/pull/4544)：修复自定义数据目录下的桌面文件保存与路径校验，补充回归测试（Draft PR）。
+- [OpenCodex #2956](https://github.com/lidge-jun/opencodex/pull/2956)：为用量分析加入自定义日期和时段筛选、离线报告与 Markdown 导出（草稿 PR，已关闭）。
