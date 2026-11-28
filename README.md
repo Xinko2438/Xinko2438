@@ -80,5 +80,5 @@
 
 **开源贡献**
 
-- [OpenMausBot #4544](https://github.com/milind-soni/OpenMausBot/pull/4544)：修复自定义数据目录下的桌面文件保存与路径校验，补充回归测试（Draft PR）。
-- [OpenCodex #2956](https://github.com/lidge-jun/opencodex/pull/2956)：为用量分析加入自定义日期和时段筛选、离线报告与 Markdown 导出（草稿 PR，已关闭）。
+- **[OpenMausBot](https://github.com/milind-soni/OpenMausBot/pull/4544) · Electron 桌面端文件保存与路径安全**。修复自定义数据目录下正常文件被误拒的问题，让保存校验以应用实际使用的目录为准，并保留路径边界和 Windows 文件句柄校验。新增 4 项基于真实文件系统的回归测试。
+- **[OpenCodex](https://github.com/lidge-jun/opencodex/pull/2956) · 用量分析与离线报告**。统一管理界面、API 和 CLI 的自定义时段查询，支持按供应商和模型筛选、离线报告与 Markdown 导出。隔离自定义查询与预设统计的缓存，避免两类结果相互影响。
