@@ -73,10 +73,10 @@
 
 | 项目 | 简介 |
 | :-- | :-- |
-| **[Portrait Lab · AI 写真](https://github.com/Xinko2438/Portrait-Lab)** | 本地优先的写真创作工作台 · 参考图与生成任务、图片批注、逐图评审及版本追溯 |
-| **[Math Insight · 错因智诊](https://github.com/Xinko2438/Math-Insight)** | 数学学习小程序（开发中） · 结构化 OCR、公式点选校对、提交快照与后台异步诊断 |
-| **[栖思 Qisi](https://github.com/Xinko2438/qisi-mindmap)** | 本地优先的思维导图工作台 · 图文节点、多维关系线与单文件便携导出 |
-| **[Motion Vault](https://github.com/Xinko2438/Motion-Vault)** | Web 动效与交互参考库 · 双模预览沙箱、源码映射与 Agent 按需检索 CLI |
+| **[Portrait Lab · AI 写真](https://github.com/Xinko2438/Portrait-Lab)** | AI 写真创作与评审工作台 · 参考图管理 → 多渠道生成 → Fabric.js 批注精修 → 逐图评审与版本追溯 |
+| **[Math Insight · 错因智诊](https://github.com/Xinko2438/Math-Insight)** | AI 数学错因诊断系统 · 微信小程序 + Node.js + SQLite：结构化 OCR / 公式点选校对 / 异步诊断 |
+| **[栖思 Qisi](https://github.com/Xinko2438/qisi-mindmap)** | 本地优先思维导图工作台 · 零服务架构 / 多形态图文节点 / 多维关系线 / 单文件便携导出 |
+| **[Motion Vault](https://github.com/Xinko2438/Motion-Vault)** | Web 动效与交互资产库 · 沙箱与视频双模预览 / 源码映射 / Agent 按需检索 CLI |
 
 **开源贡献**
 
