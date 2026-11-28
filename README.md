@@ -67,7 +67,7 @@
 | **UI Library** | 可交互的 UI 组件库 | [打开作品](https://xinko.link/folio/ui-library/new) |
 | **Motion Vault** | 网页动效与交互参考库 | [打开作品](https://xinko.link/folio/motion-vault/) |
 | **Portrait Lab** | AI 写真工作台 · 成片评审与对比 | [打开作品](https://xinko.link/folio/portrait-lab/?run=run-demo-review&from=history) |
-| **Bollo 小店** | 常用 AI 工具的订阅开通与续订 | [访问小店](https://aishop.sparkye.web.id/) |
+| **Bollo 小店** | 海外 AI 会员订阅开通 SaaS 平台 | [访问小店](https://aishop.sparkye.web.id/) |
 
 ## 精选项目
 
